@@ -408,7 +408,6 @@
         <option name="DEFAULT_GLOBAL_VARIABLE">
             <value>
                 <option name="FOREGROUND" value="1080"/>
-                <option name="FONT_TYPE" value="2"/>
             </value>
         </option>
         <option name="DEFAULT_IDENTIFIER" baseAttributes="TEXT"/>
@@ -484,7 +483,6 @@
         <option name="DEFAULT_STATIC_FIELD">
             <value>
                 <option name="FOREGROUND" value="1080"/>
-                <option name="FONT_TYPE" value="2"/>
             </value>
         </option>
         <option name="DEFAULT_STATIC_METHOD">
@@ -625,7 +623,6 @@
         <option name="GO_BUILTIN_VARIABLE">
             <value>
                 <option name="FOREGROUND" value="1080"/>
-                <option name="FONT_TYPE" value="2"/>
             </value>
         </option>
         <option name="GO_EXPORTED_FUNCTION">
@@ -855,7 +852,6 @@
         <option name="JS.GLOBAL_VARIABLE">
             <value>
                 <option name="FOREGROUND" value="1080"/>
-                <option name="FONT_TYPE" value="2"/>
             </value>
         </option>
         <option name="JS.IMPORT_SPECIFIER">
@@ -1620,7 +1616,7 @@
         <option name="STATIC_FIELD_ATTRIBUTES">
             <value>
                 <option name="FOREGROUND" value="660e7a"/>
-                <option name="FONT_TYPE" value="3"/>
+                <option name="FONT_TYPE" value="1"/>
             </value>
         </option>
         <option name="STATIC_METHOD_ATTRIBUTES">
