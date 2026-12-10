@@ -110,7 +110,7 @@
     "Island.borderWidth": 5,
     "Island.borderColor": "#F7F8FA",
     "Island.inactiveAlpha": 0.44,
-    "MainWindow.background": "#EBECF0",
+    "MainWindow.background": "#DFE1E5",
     "MainToolbar.borderColor": "#F7F8FA00",
     "ToolWindow.Stripe.borderColor": "#F7F8FA00",
     "StatusBar.borderColor": "#F7F8FA00",
